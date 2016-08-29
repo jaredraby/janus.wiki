@@ -1,6 +1,6 @@
 #Requirements
 
-**P1 Requirements**  
+**P1 Requirements** 
 Must haves.
  
   * Product *must* have a front end with the following:
@@ -18,16 +18,22 @@ Must haves.
     * Conversion system
       * Capabilty to convert file of format `X` with a request to conversion for format `Y` and return a file of format `Y`
       * Ability to convert between the following formats within the same column:  
+
+  * Website *must* have email information located on it.
+  * Website *must* have donate button on it.
       
 <center>
 
-| Audio    | Video    | Picture  | Document |
+| Audio    | Video    | Picture  | Document <sup>1</sup> |
 |----------|----------|----------|----------|
 | `*.mp3`  | `*.webm` | `*.png`  | `*.doc`  |
 | `*.mp4`  | `*.flv`  | `*.img`  | `*.docx` |
 | `*.flac` | `*.gif`  | `*.jpeg` | `*.pdf`  |
 | `*.raw`  | `*.wav`  |          | `*.txt`  |
 | `*.wav`  | `*.avi`  |          | `*.md`   |
+
+
+<sup>1 </sup> V1 of the product will focus on document -> PDF conversion only.
 
 </center>
 
