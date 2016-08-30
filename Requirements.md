@@ -42,7 +42,9 @@ Must haves.
 **P2 Requirements**  
 Should haves.
 
+  * *Should* preload document as soon as the file is dropped into the client. Transfer time is not something that the user should be waiting on. All that's needed is the request format after that. Request should come over with the same request ID, so if the document hasn't finished loading, it will not affect the request.
   * *Should* takes folders and convert all files in folder of format `X` into format `Y` and return the folder.
+  * Product *should* have a command line API to call for conversion on local machine without using website.
 
 **P3 Requirements**  
 May Haves.
@@ -50,3 +52,4 @@ May Haves.
   * *May* take folders with multiple formats `A`, `B`,...`N` and offer conversion of each to a single format `Y`.
   * *May* take multiple format `A`, `B`,...`N` and offer conversion of each to corresponding format, return folder of converted formats.
     * i.e. All `A` -> `X`, all `B` -> `Y`, etc
+  * *May* use machine learning to convert pdfs to text.
