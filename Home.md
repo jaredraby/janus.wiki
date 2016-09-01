@@ -1,12 +1,12 @@
-# Janus
+# Junas
 ## Convert what you'd like
 
-Janus is a service that will convert a file of your to any other compatible format. Client facing should be a drag and drop interface where the user picks a file, the server will then display compatible formats and the users picks. Site returns the converted file.
+Junas is a service that will convert a file of your to any other compatible format. Client facing should be a drag and drop interface where the user picks a file, the server will then display compatible formats and the users picks. Site returns the converted file.
 
 
 ###The How
 
-Janus uses a python based backend and web front end. When a user drags the requested file into the client several things happen:
+Junas uses a python based backend and web front end. When a user drags the requested file into the client several things happen:
   
   * The file extension is taken and used in a dictionary, finding the available conversion types the converter supports.
   * The user is then presented with available file extensions which can be selected for a return file format.
@@ -20,4 +20,4 @@ Janus uses a python based backend and web front end. When a user drags the reque
   
 ###About
 
-I'm learning to develop and shift my career path to software engineering and I needed a project to hone my python / front end skills. This created Janus.
+I'm learning to develop and shift my career path to software engineering and I needed a project to hone my python / front end skills. This created Junas.
